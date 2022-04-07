@@ -11,4 +11,4 @@ Sonstige Kommunikation läuft über den Discord Chat
 
 ## Fortschritt
 
-* Der Aktuelle Fortschritt ist über das [Milestones Tab}(https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestones) einsehbar.
+* Der Aktuelle Fortschritt ist über das [Milestones Tab](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestones) einsehbar.
