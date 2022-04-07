@@ -8,3 +8,7 @@ Sonstige Kommunikation läuft über den Discord Chat
 
 ## Planung
 * Planung und Ideensammlung laufen über das [Projects Tab](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/projects/1) in diesem GitHub Repo
+
+## Fortschritt
+
+* Der Aktuelle Fortschritt ist über das [Milestones Tab}(https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestones) einsehbar.
