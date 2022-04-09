@@ -12,3 +12,6 @@ Sonstige Kommunikation läuft über den Discord Chat
 ## Fortschritt
 
 * Der Aktuelle Fortschritt ist über das [Milestones Tab](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestones) einsehbar.
+
+# Das Script für MVP 
+* [Das Script](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/wiki/Skript) beschreibt die Vorgehensweise und der Aufbau des MVPs und des weiteren Tutorials.
