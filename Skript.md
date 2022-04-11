@@ -26,3 +26,12 @@ Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mi
 
 ## Voraussetzungen
 Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
+
+## Teil 1
+* Verbindung zur Datenbank herstellen
+* Tabellen erstellen
+* Tabellen mit Dummy-Daten befüllen
+* Dummy-Daten ausgeben
+* Tatsächliche Tabellen erstellen
+* CSV-Dateien einlesen
+* Inhalte der neuen Tabellen ausgeben
