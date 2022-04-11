@@ -11,7 +11,7 @@ Video oder Präsi?
 
 
 ## Einleitung: 
-Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufagbenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. 
+Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufagbenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
 
 1. Ziel: Die Studenten sind in der Lage die grundlegenden Funktion von SQL zu verstehen und umzusetzen. Sie können Tabellen erstellen, diese mit Inhalten aus CSV-Dateien füllen und die Inhalte auszugeben.
 
