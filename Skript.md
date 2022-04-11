@@ -2,9 +2,6 @@
 * Plan,Timing
 Wie lange soll das [MVP](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestone/1)/Tutorial sein?
 Wie viel Theorie vs. Praktik?
-* Aufbau des MVPs:
-Werden die Aufgaben aufeinander aufgebaut? 
-Die Lösungen sollen vorbereitet und zugänglich gemacht werden
 
 * Aufgabenverteilung
 
@@ -12,8 +9,9 @@ Die Lösungen sollen vorbereitet und zugänglich gemacht werden
 Wie viele sollen präsentieren?
 Video oder Präsi?
 
-Einleitung: 
-Der Workshop ist in 3 Abschnitte unterteilt.
+
+* Einleitung: 
+Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufagbenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. 
 
 1. Ziel: Die Studenten sind in der Lage die grundlegenden Funktion von SQL zu verstehen und umzusetzen. Sie können Tabellen erstellen, diese mit Inhalten aus CSV-Dateien füllen und die Inhalte auszugeben.
 
@@ -22,4 +20,7 @@ Der Workshop ist in 3 Abschnitte unterteilt.
 3. Ziel: Die Studenten sind in der Lage Metainformationen mithilfe von PRAGMA-Funktionen auszugeben. 
 
 4. Ziel: Die Studenten können mit verschiedenen SQL Joins umgehen, um Daten aus verschiedenen Tabellen zu verknüpfen. 
+
+* Die Geschichte
+
 
