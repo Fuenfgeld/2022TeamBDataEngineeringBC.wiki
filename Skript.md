@@ -24,3 +24,6 @@ Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in
 ## Geschichte
 Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mithilfe dreier Tabellen können Sie ein Tier suchen welches ihren Anforderungen entspricht (Größe, Futterkosten, ...)
 
+##
+Voraussetzungen
+Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
