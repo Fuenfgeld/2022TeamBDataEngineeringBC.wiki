@@ -35,3 +35,9 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 * Tatsächliche Tabellen erstellen
 * CSV-Dateien einlesen
 * Inhalte der neuen Tabellen ausgeben
+
+## Teil 2
+
+## Teil 3
+
+## Teil 4
