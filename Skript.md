@@ -10,7 +10,7 @@ Wie viele sollen präsentieren?
 Video oder Präsi?
 
 
-* Einleitung: 
+## Einleitung: 
 Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufagbenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. 
 
 1. Ziel: Die Studenten sind in der Lage die grundlegenden Funktion von SQL zu verstehen und umzusetzen. Sie können Tabellen erstellen, diese mit Inhalten aus CSV-Dateien füllen und die Inhalte auszugeben.
@@ -21,6 +21,6 @@ Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in
 
 4. Ziel: Die Studenten können mit verschiedenen SQL Joins umgehen, um Daten aus verschiedenen Tabellen zu verknüpfen. 
 
-* Die Geschichte
-
+## Geschichte
+Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mithilfe dreier Tabellen können Sie ein Tier suchen welches ihren Anforderungen entspricht (Größe, Futterkosten, ...)
 
