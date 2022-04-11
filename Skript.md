@@ -9,5 +9,12 @@ Die Lösungen sollen vorbereitet und zugänglich gemacht werden
 * Aufgabenverteilung
 
 * Vorgehensweise 
-Wie vile sollen präsentieren?
+Wie viele sollen präsentieren?
 Video oder Präsi?
+
+Einleitung: 
+Der Workshop ist in 3 Abschnitte unterteilt:
+
+1. Ziel: Die Studenten sind in der Lage die grundlegenden Funktion von SQL zu verstehen und umzusetzen. Sie können Tabellen erstellen, diese mit Inhalten aus CSV-Dateien füllen und die Inhalte auszugeben.
+
+2. Ziel: 
