@@ -1,5 +1,5 @@
 ## Allgemeines
-* Wie lange soll das [MVP](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestone/1)/Tutorial sein? -> ca. 60 Minuten, überziehen möglich.
+* Wie lange soll der Workshop? -> ca. 60 Minuten, überziehen möglich.
 * Wie viel Theorie vs. Praktik? -> Pratkischer Teil wichtig!
 * Abgabe bis 05.05.22
 * Alle müssen präsentieren 
