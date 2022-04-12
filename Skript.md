@@ -5,15 +5,6 @@
 * Alle müssen präsentieren 
 * Präsentation mit Theorie und anschließendem Live-Coding
 
-## Anforderungen an das Skript
-* Plan,Timing
-
-
-* Aufgabenverteilung
-
-* Vorgehensweise 
-Wie viele sollen präsentieren?
-Video oder Präsi?
 
 
 ## Einleitung: 
