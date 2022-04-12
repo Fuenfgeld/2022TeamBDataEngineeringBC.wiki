@@ -1,7 +1,10 @@
+## Allgemeines
+* Wie lange soll das [MVP](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestone/1)/Tutorial sein? -> ca. 60 Minuten, überziehen möglich.
+* Wie viel Theorie vs. Praktik? -> Pratkischer Teil wichtig!
+
 ## Anforderungen an das Skript
 * Plan,Timing
-Wie lange soll das [MVP](https://github.com/Fuenfgeld/2022TeamBDataEngineeringBC/milestone/1)/Tutorial sein? -> ca. 60 Minuten, überziehen möglich.
-Wie viel Theorie vs. Praktik? -> Pratkischer Teil wichtig!
+
 
 * Aufgabenverteilung
 
