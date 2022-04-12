@@ -1,14 +1,14 @@
 ## Allgemeines
-* Wie lange soll der Workshop? -> ca. 60 Minuten, überziehen möglich.
-* Wie viel Theorie vs. Praktik? -> Pratkischer Teil wichtig!
+* Wie lange soll der Workshop sein? -> ca. 60 Minuten, überziehen möglich.
+* Wie viel Theorie vs. Praktik? -> Praktischer Teil wichtig!
 * Abgabe bis 05.05.22
 * Alle müssen präsentieren 
 * Präsentation mit Theorie und anschließendem Live-Coding
 
 
 
-## Einleitung: 
-Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufagbenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
+## Einleitung 
+Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
 
 1. Ziel: Die Studenten sind in der Lage die grundlegenden Funktion von SQL zu verstehen und umzusetzen. Sie können Tabellen erstellen, diese mit Inhalten aus CSV-Dateien füllen und die Inhalte auszugeben.
 
