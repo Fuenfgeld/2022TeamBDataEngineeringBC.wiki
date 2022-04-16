@@ -10,7 +10,7 @@
 ## Einleitung 
 Der einstündige Workshop ist in 3 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
 
-1. Ziel: Aus gegebenen Tabellen soll deren Datenbank-Schema in Erfahrung gebracht und daraus ein ER-Diagramm erstellt werden.
+1. Ziel: Die Studenten können aus gegebenen Tabellen deren Datenbank-Schema in Erfahrung bringen und daraus ein ER-Diagramm erstellen.
 
 2. Ziel: Den Studenten soll das Konzept SQL näher gebracht werden. Die für eine Datenbank-Transformation essentiellen Funktionen sollen vermittelt werden. Die Studenten lernen den Umgang mit Sub-Querys / Sub-Selects. 
 
@@ -25,10 +25,12 @@ Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mi
 Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
 
 ## Teil 1
+* Was ist eine OLAP- & OLTP-Datenbank?
 
 ## Teil 2
- 
+* Sub-Querys / Sub-Selects
 
 ## Teil 3
 
 ## Teil 4
+* Sternschema
