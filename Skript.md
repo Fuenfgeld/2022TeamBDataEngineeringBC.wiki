@@ -10,11 +10,11 @@
 ## Einleitung 
 Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
 
-1. Ziel: Die Studenten können aus gegebenen Tabellen deren Datenbank-Schema in Erfahrung bringen und daraus ein ER-Diagramm erstellen.
+1. Ziel: Die Studenten können aus gegebenen Tabellen deren Datenbank-Schema in Erfahrung bringen und daraus ein ER-Diagramm erstellen. (z.B. mithilfe von PRAGMA Funktionen)
 
 2. Ziel: Den Studenten soll das Konzept SQL näher gebracht werden. Die für eine Datenbank-Transformation essentiellen Funktionen sollen vermittelt werden. Die Studenten lernen den Umgang mit Sub-Querys / Sub-Selects. 
 
-3. Ziel: Die Studenten sind in der Lage Metainformationen mithilfe von PRAGMA-Funktionen auszugeben. 
+3. Ziel: Die Studenten sind in der Lage verschiedene Verarbeitungssysteme zu verstehen. Sie wissen was ein Sternschema ist und kennen dessen Einsatzzwecke.
 
 4. Ziel: Die Studenten sind in der Lage eine Datentransformation, zu einem Stern Schema  hin, durchzuführen. 
 
