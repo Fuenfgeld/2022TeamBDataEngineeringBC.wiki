@@ -25,12 +25,20 @@ Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mi
 Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
 
 ## Teil 1
-* Was ist eine OLAP- & OLTP-Datenbank?
+*
+* Tabellenstruktur herausfinden
+* ER-Diagramm erstellen
 
 ## Teil 2
+* Selects 
+* Joins
 * Sub-Querys / Sub-Selects
 
 ## Teil 3
+* Was ist eine OLAP- & OLTP-Datenbank?
+* was ist ein sternschema
+* usecase für sternschema 
 
 ## Teil 4
-* Sternschema
+* Sternschema erstellen
+* Datenbank in Sternschema umwandeln (Transformation) 
