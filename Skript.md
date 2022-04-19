@@ -26,7 +26,7 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 
 ## Teil 1
 * Allgemeine Einführung
-* Tabellenstruktur herausfinden
+* Tabellenstruktur herausfinden (Analyse der Metadaten, Private/Foreign Keys, Constrains, Indexes)
 * ER-Diagramm erstellen
 
 ## Teil 2
