@@ -15,11 +15,12 @@ Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in
 * Übungen 1
 * Theorieteil 2
 * Übungen 2
-* Theorie 3
-* Übungen 3
+* Theorie 3+4
+* Übungen 3+4 
 
 Der Stand nach jeder Übung wird als Lösung/Lernkontrolle hochgeladen.
 
+## Ziele
 
 1. Ziel: Die Studenten können aus gegebenen Tabellen deren Datenbank-Schema in Erfahrung bringen und daraus ein ER-Diagramm erstellen. (z.B. mithilfe von PRAGMA Funktionen)
 
