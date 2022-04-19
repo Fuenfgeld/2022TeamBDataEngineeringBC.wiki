@@ -25,7 +25,7 @@ Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mi
 Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
 
 ## Teil 1
-*
+* Allgemeine Einführung
 * Tabellenstruktur herausfinden
 * ER-Diagramm erstellen
 
@@ -36,8 +36,8 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 
 ## Teil 3
 * Was ist eine OLAP- & OLTP-Datenbank?
-* was ist ein sternschema
-* usecase für sternschema 
+* Was ist ein Sternschema
+* Usecase für Sternschema 
 
 ## Teil 4
 * Sternschema erstellen
