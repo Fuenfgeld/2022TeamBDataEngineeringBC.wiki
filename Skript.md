@@ -17,6 +17,8 @@ Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in
 * Übungen 2
 * Theorie 3+4
 * Übungen 3+4 
+* Fazit
+* Fragen
 
 Der Stand nach jeder Übung wird als Lösung/Lernkontrolle hochgeladen.
 
