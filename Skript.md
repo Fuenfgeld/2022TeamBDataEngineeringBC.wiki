@@ -44,15 +44,16 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 * ER-Diagramm erstellen
 
 ## Teil 2
-* Selects 
-* Joins
+* Analyse der Daten
+* komplizierte Join-Abfrage
 * Sub-Querys / Sub-Selects
 
 ## Teil 3
+Join-Abfragen sind in dieser Struktur sehr kompliziert, deshalb: Sternschema
 * Was ist eine OLAP- & OLTP-Datenbank?
 * Was ist ein Sternschema
 * Usecase für Sternschema 
 
 ## Teil 4
-* Sternschema erstellen
 * Datenbank in Sternschema umwandeln (Transformation) 
+* gleiche Join-Abfrage wie in Teil 2, aber jetzt geht es viel einfacher
