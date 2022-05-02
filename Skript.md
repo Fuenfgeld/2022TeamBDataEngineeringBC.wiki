@@ -8,15 +8,15 @@
 
 
 ## Einleitung / Aufbau
-Der einstündige Workshop ist in 4 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
+Der einstündige Workshop ist in 3 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
 
 * Einleitung
 * Theorieteil 1
 * Übungen 1
 * Theorieteil 2
 * Übungen 2
-* Theorie 3+4
-* Übungen 3+4 
+* Theorie 3
+* Übungen 3
 * Fazit
 * Fragen
 
@@ -26,14 +26,12 @@ Der Stand nach jeder Übung wird als Lösung/Lernkontrolle hochgeladen.
 
 1. Ziel: Die Studenten können aus gegebenen Tabellen deren Datenbank-Schema in Erfahrung bringen und daraus ein ER-Diagramm erstellen. (z.B. mithilfe von PRAGMA Funktionen)
 
-2. Ziel: Den Studenten soll das Konzept SQL näher gebracht werden. Die für eine Datenbank-Transformation essentiellen Funktionen sollen vermittelt werden. Die Studenten lernen den Umgang mit Sub-Querys / Sub-Selects. 
+2. Ziel: Den Studenten soll das Konzept SQL näher gebracht werden. Die für eine Datenbank-Transformation essentiellen Funktionen sollen vermittelt werden. Die Studenten lernen den Umgang mit Sub-Querys / Sub-Selects. Zudem können die Studenten OLTP und OLAP Datenbanken unterscheiden.
 
-3. Ziel: Die Studenten sind in der Lage verschiedene Verarbeitungssysteme zu verstehen. Sie wissen was ein Sternschema ist und kennen dessen Einsatzzwecke.
-
-4. Ziel: Die Studenten sind in der Lage eine Datentransformation, zu einem Stern Schema  hin, durchzuführen. 
+3. Ziel: Die Studenten sind in der Lage verschiedene Verarbeitungssysteme zu verstehen. Sie wissen was ein Sternschema ist und kennen dessen Einsatzzwecke. Die Studenten sind in der Lage eine Datentransformation, zu einem Stern Schema hin, durchzuführen. 
 
 ## Geschichte
-Herr und Frau Müller wollen ein Haustier kaufen und werden sich nicht einig. Mithilfe dreier Tabellen können Sie ein Tier suchen welches ihren Anforderungen entspricht (Größe, Futterkosten, ...)
+Wir sind eine Firma, welche Daten auswertet. Eine Tierhandlung hat uns Zugang zu ihrer Datenbank über Verkäufe zu geben, um herauszufinden, welcher Mitarbeiter den meisten Umsatz generiert. Leider hat die IT-Abteilung vergessen, uns die Tabellenstruktur mitzuteilen. 
 
 ## Voraussetzungen
 Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research.google.com/) ausführen zu können.
@@ -53,4 +51,4 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 * Was ist ein Sternschema
 * Usecase für Sternschema 
 * Datenbank in Sternschema umwandeln (Transformation) 
-* gleiche Join-Abfrage wie in Teil 2
+* gleiche Join-Abfrage wie in Teil 2, ist die Abfrage bei einer Datenbank im Sternschema einfacher?
