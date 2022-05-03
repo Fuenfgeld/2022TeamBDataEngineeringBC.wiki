@@ -1,26 +1,6 @@
-## Allgemeines
-* Wie lange soll der Workshop sein? -> ca. 60 Minuten, überziehen möglich.
-* Wie viel Theorie vs. Praktik? -> Praktischer Teil wichtig!
-* Abgabe bis 05.05.22
-* Alle müssen präsentieren 
-* Präsentation mit Theorie und anschließendem Live-Coding
 
-
-
-## Einleitung / Aufbau
-Der einstündige Workshop ist in 3 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Für die einzelnen Abschnitte werden Zwischenlösungen bereitgestellt. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. 
-
-* Einleitung
-* Theorieteil 1
-* Übungen 1
-* Theorieteil 2
-* Übungen 2
-* Theorie 3
-* Übungen 3
-* Fazit
-* Fragen
-
-Der Stand nach jeder Übung wird als Lösung/Lernkontrolle hochgeladen.
+## Aufbau
+Der einstündige Workshop ist in 3 Abschnitte unterteilt. Die Abschnitte sind in sich geschlossen, die "Geschichte" zieht sich jedoch durch alle Aufgabenteile. Jeder Abschnitt besteht aus Erklärung der neuen Inhalte, Vorführung der Funktion der neuen Inhalte, Durchführung in Form einer kleinen Übung und einer Überprüfung der Übung mithilfe von bereitgestellten Lösungen. Der Stand nach jeder Übung wird als Lösung/Lernkontrolle hochgeladen.
 
 ## Ziele
 
