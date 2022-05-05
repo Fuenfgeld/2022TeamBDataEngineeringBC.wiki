@@ -23,7 +23,6 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 
 ## Teil 2
 * Analyse der Daten
-* Join-Abfrage
 * Sub-Querys / Sub-Selects
 * Was ist eine OLAP- & OLTP-Datenbank?
 
@@ -31,4 +30,4 @@ Es wird ein Google-Account benötigt, um das Colab [hier](https://colab.research
 * Was ist ein Sternschema
 * Usecase für Sternschema 
 * Datenbank in Sternschema umwandeln (Transformation) 
-* gleiche Join-Abfrage wie in Teil 2, ist die Abfrage bei einer Datenbank im Sternschema einfacher?
+* Join-Abfrage
